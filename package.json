@@ -7,6 +7,6 @@
   "author": "Alexandre DEVELY",
   "license": "GNU GPL 2",
   "dependencies": {
-    "ws": "^8.23.4"
+    "ws": "^7.5.14"
   }
 }
